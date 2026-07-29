@@ -1,0 +1,223 @@
+.resume-builder {
+    padding: 20px;
+  }
+  
+  .container {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .form-section {
+    flex: 1;
+  }
+  
+  .form-section input,
+  .form-section textarea {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  .form-section textarea {
+    height: 100px;
+  }
+  
+  .section-item {
+    margin-bottom: 15px;
+  }
+  
+  .form-section button {
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+  
+  .form-section button:hover {
+    background-color: #0056b3;
+  }
+  
+  .resume-preview {
+    flex: 1;
+  }
+  
+  .resume {
+    padding: 20px;
+    border: 1px solid #ccc;
+  }
+  
+  /* Classic Template */
+  .resume-classic .classic-layout {
+    background-color: #fff;
+    color: #000;
+    font-family: 'Times New Roman', Times, serif;
+  }
+  
+  .resume-classic .resume-header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+  }
+  
+  .resume-classic .resume-section {
+    margin: 15px 0;
+  }
+  
+  .resume-classic h2 {
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 1px solid #000;
+    margin-bottom: 10px;
+  }
+  
+  .resume-classic .resume-item {
+    margin: 10px 0;
+  }
+  
+  /* Modern Template */
+  .resume-modern .modern-layout {
+    display: flex;
+    background-color: #fff;
+    font-family: Arial, sans-serif;
+  }
+  
+  .resume-modern .modern-sidebar {
+    width: 30%;
+    background-color: #005b96;
+    color: #fff;
+    padding: 20px;
+  }
+  
+  .resume-modern .modern-sidebar h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .resume-modern .modern-sidebar p {
+    font-size: 12px;
+    margin: 5px 0;
+  }
+  
+  .resume-modern .modern-sidebar h2 {
+    font-size: 16px;
+    margin-top: 20px;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 5px;
+  }
+  
+  .resume-modern .modern-sidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .resume-modern .modern-sidebar li {
+    font-size: 12px;
+    margin: 5px 0;
+  }
+  
+  .resume-modern .modern-content {
+    width: 70%;
+    padding: 20px;
+    color: #333;
+  }
+  
+  .resume-modern .resume-section {
+    margin: 15px 0;
+  }
+  
+  .resume-modern h2 {
+    font-size: 16px;
+    color: #005b96;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .resume-modern .resume-item {
+    margin: 10px 0;
+  }
+  
+  .resume-modern .resume-item h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  
+  .resume-modern .resume-item p {
+    font-size: 12px;
+  }
+  
+  /* Creative Template */
+  .resume-creative .creative-layout {
+    background-color: #fff;
+    color: #333;
+    font-family: 'Georgia', serif;
+  }
+  
+  .resume-creative .creative-header {
+    background-color: #ff6f61;
+    color: #fff;
+    padding: 20px;
+    position: relative;
+  }
+  
+  .resume-creative .creative-header::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background-color: #d35400;
+  }
+  
+  .resume-creative .creative-header h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+  
+  .resume-creative .creative-header p {
+    font-size: 12px;
+  }
+  
+  .resume-creative .resume-section {
+    margin: 15px 20px;
+    padding: 10px;
+    border-left: 3px solid #ff6f61;
+  }
+  
+  .resume-creative h2 {
+    font-size: 18px;
+    color: #d35400;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+  
+  .resume-creative .resume-item {
+    margin: 10px 0;
+  }
+  
+  .resume-creative .resume-item h3 {
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .resume-creative .resume-item p {
+    font-size: 12px;
+  }
+  
+  .resume-creative ul {
+    list-style: square;
+    padding-left: 20px;
+  }
+  
+  .resume-creative li {
+    font-size: 12px;
+    margin: 5px 0;
+  }

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - SkillHub Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 600;
+            color: #314488;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Add these new rules for the logo image */
+        .logo img {
+            width: 40px; /* Adjust this value as needed */
+            height: 40px; /* Adjust this value as needed */
+            margin-right: 10px; /* Adds space between logo and text */
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #314488;
+        }
+
+        /* Sign In Section */
+        .signin-section {
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .signin-section h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: #314488;
+        }
+
+        .signin-section form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .signin-section label {
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .signin-section input[type="email"],
+        .signin-section input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        .signin-section input[type="email"]:focus,
+        .signin-section input[type="password"]:focus {
+            border-color: #314488;
+            outline: none;
+        }
+
+        .signin-section button {
+            padding: 12px;
+            background-color: #314488;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .signin-section button:hover {
+            background-color: #314488;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            header {
+                padding: 20px;
+            }
+
+            .signin-section {
+                margin: 20px;
+                padding: 20px;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            /* Add responsive logo sizing */
+            .logo img {
+                width: 30px;
+                height: 30px;
+            }
+
+            nav a {
+                margin-left: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="/logo.jpg" alt="Website Logo">SkillHub Resume</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <section class="signin-section">
+        <h2>Sign In</h2>
+        <form id="signin-form">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <button type="submit">Sign In</button>
+        </form>
+    </section>
+    <script>
+        document.getElementById('signin-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+    
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+    
+            try {
+                const res = await fetch('http://localhost:5000/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ email, password })
+                });
+    
+                const data = await res.json();
+    
+                if (res.ok) {
+                    // Save token and user info
+                    localStorage.setItem("token", data.token);
+                    localStorage.setItem("user", JSON.stringify(data.user));
+    
+                    alert("Login successful!");
+                    window.location.href = "index.html";
+                } else {
+                    alert(data.message || "Login failed");
+                }
+            } catch (err) {
+                console.error(err);
+                alert("An error occurred while signing in.");
+            }
+        });
+    </script>
+</body>
+</html>

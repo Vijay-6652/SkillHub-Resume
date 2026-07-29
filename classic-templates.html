@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillHub Resume - Classic Templates</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 24px;
+            font-weight: 600;
+            color: #314488;
+        }
+        .logo img {
+            width: 40px; 
+            height: 40px; 
+            margin-right: 10px; 
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color:#314488 ;
+        }
+
+        /* Templates Section */
+        .templates-section {
+            padding: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .templates-section h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 40px;
+        }
+
+        .templates-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .template-card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .template-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .template-card img {
+            width: 75%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .template-card h3 {
+            font-size: 20px;
+            margin: 15px 0;
+        }
+
+        .template-card p {
+            font-size: 14px;
+            color: #666;
+            padding: 0 15px 15px;
+        }
+
+        .template-card button {
+            display: block;
+            width: 150px;
+            margin: 0 auto 20px;
+            padding: 10px;
+            background-color: #314488;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .template-card button:hover {
+            background-color: #314488;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #fff;
+            margin-top: 50px;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="/log1.jpg" alt="Website Logo">SkillHub Resume</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">Templates</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="templates-section">
+        <h2>Classic Resume Templates</h2>
+        <div class="templates-container">
+            <!-- Template 1 (Chanchal Sharma) -->
+            <div class="template-card">
+                <!-- Replace this with your actual image URL or local path -->
+                <img src="https://cdn.create.microsoft.com/catalog-assets/en-us/677f5c66-2320-431a-b04f-e13165d80e78/thumbnails/616/ats-office-manager-resume-modern-simple-2-1-cc3494c8aec0.webp" alt="Chanchal Sharma Template">
+                <h3>Classic - Chanchal Sharma</h3>
+                <p>A clean, professional layout optimized for ATS systems and office management roles.</p>
+                <button onclick="window.location.href='create-resume.html'">Use Template</button>
+            </div>
+
+            <!-- Template 2 (Caleb Foster) -->
+            <div class="template-card">
+                <!-- Replace this with your actual image URL or local path -->
+                <img src="https://cdn.create.microsoft.com/catalog-assets/en-us/3e28b7cf-2513-42bf-ad3a-ff2122f8d887/thumbnails/616/ats-basic-hr-resume-white-modern-simple-2-1-702339c2013b.webp" alt="Caleb Foster Template">
+                <h3>Classic - Caleb Foster</h3>
+                <p>A timeless design optimized for ATS, ideal for HR and leadership roles.</p>
+                <button onclick="window.location.href='create-resume.html'">Use Template</button>
+            </div>
+            <!-- Template 3 (Chanchal Sharma) -->
+            <div class="template-card">
+                <!-- Replace this with your actual image URL or local path -->
+                <img src="https://cdn.create.microsoft.com/catalog-assets/en-us/a8bd8a14-9ea2-40cf-af65-bf5e5b2944b5/thumbnails/616/ats-classic-hr-resume-white-modern-simple-2-1-8aa636d33184.webp" alt="Chanchal Sharma Template">
+                <h3>Classic - Janna Gardner</h3>
+                <p>A clean, professional layout optimized for ATS systems and office management roles.</p>
+                <button onclick="window.location.href='create-resume.html'">Use Template</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 SkillHub Resume. All rights reserved.</p>
+    </footer>
+</body>
+</html>
